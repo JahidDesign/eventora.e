@@ -1,0 +1,51 @@
+[
+    {
+      "id": 1,
+      "title": "Luxury Hotel Bed",
+      "description": "King-sized bed with premium linens and orthopedic mattress.",
+      "price": "$899.00",
+      "image": "https://i.ibb.co/FqhGkmct/antonio-araujo-NTg-JBVd-HQC8-unsplash.jpg",
+      "tag": "HOTEL"
+    },
+    {
+      "id": 2,
+      "title": "Smart Lighting System",
+      "description": "Voice-controlled smart lighting with ambient modes.",
+      "price": "$179.99",
+      "image": "https://i.ibb.co/Xxs3yqvJ/dada-design-ngf-Sl-Nkc-TWo-unsplash.jpg",
+      "tag": "LIVING"
+    },
+    {
+      "id": 3,
+      "title": "Modern Sofa Set",
+      "description": "Elegant and comfortable 3-piece sofa for your living room.",
+      "price": "$1,299.00",
+      "image": "https://i.ibb.co/gLr88PYD/ali-moradi-vz9-Ib-CAXHKQ-unsplash.jpg",
+      "tag": "LIVING"
+    },
+    {
+      "id": 4,
+      "title": "Hotel Room Desk Lamp",
+      "description": "Sleek desk lamp with USB charging and dimmable light.",
+      "price": "$69.99",
+      "image": "https://i.ibb.co/tPT62cJ7/di-an-h-Zy-XBmcd-OLsc-unsplash.jpg",
+      "tag": "HOTEL"
+    },
+    {
+      "id": 5,
+      "title": "Wall Art Set",
+      "description": "Abstract canvas wall art for modern hotel or living space.",
+      "price": "$129.00",
+      "image": "https://i.ibb.co/Qv0vNXhx/claudio-schwarz-VPT1-C8b-OE8-unsplash.jpg",
+      "tag": "DECOR"
+    },
+    {
+      "id": 6,
+      "title": "Recliner Chair",
+      "description": "High-back recliner for lounging in comfort at home or hotel.",
+      "price": "$349.99",
+      "image": "https://i.ibb.co/S413cW6F/holly-stratton-t-BAzq-Ud-XPno-unsplash.jpg",
+      "tag": "LIVING"
+    }
+  ]
+  

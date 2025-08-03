@@ -1,0 +1,134 @@
+[
+  {
+    "id": "even001",
+    "name": "Design Summit 2025",
+    "trinner_name": "Emily Chen",
+    "thumbnail": "https://i.ibb.co/5gJVqG8W/Design-Summit2025.jpg",
+    "category": "Conference",
+    "date": "2025-06-15",
+    "location": "New York, USA",
+    "entry_fee": "$500",
+    "description": "An international summit for designers to explore Material Design trends and UI/UX innovation."
+  },
+  {
+    "id": "even002",
+    "name": "UX Workshop Pro",
+     "trinner_name": "Liam Patel",
+    "thumbnail": "https://i.ibb.co/2D6b18Q/UXWorkshop-Pro.jpg",
+    "category": "Workshop",
+    "date": "2025-07-10",
+    "location": "San Francisco, USA",
+    "entry_fee": "$350",
+    "description": "A hands-on UX workshop for designers looking to boost their prototyping and user testing skills."
+  },
+  {
+    "id": "even003",
+    "name": "Creative Minds Expo",
+     "trinner_name": "Sarah Johnson",
+    "thumbnail": "https://i.ibb.co/23m60zPd/Creative-Minds-Expo.png",
+    "category": "Exhibition",
+    "date": "2025-08-01",
+    "location": "London, UK",
+    "entry_fee": "$250",
+    "description": "Showcasing creative works from top designers and artists, with interactive design booths."
+  },
+  {
+    "id": "even004",
+    "name": "Digital Future Fest",
+     "trinner_name": "Carlos Rivera",
+    "thumbnail": "https://i.ibb.co/0jLM1vhD/Digital-Future-Fest.webp",
+    "category": "Festival",
+    "date": "2025-09-20",
+    "location": "Berlin, Germany",
+    "entry_fee": "$450",
+    "description": "A festival blending design, technology, and digital marketing innovations in one space."
+  },
+  {
+    "id": "even005",
+    "name": "UI/UX Bootcamp",
+     "trinner_name": "Ava Thompson",
+    "thumbnail": "https://i.ibb.co/Hpd1wNZc/bootcamp.png",
+    "category": "Training",
+    "date": "2025-05-25",
+    "location": "Toronto, Canada",
+    "entry_fee": "$500",
+    "description": "Intensive training bootcamp for UI/UX design professionals with top industry mentors."
+  },
+  {
+    "id": "even006",
+    "name": "Startup Designers Meetup",
+     "trinner_name": "Noah Lee",
+    "thumbnail": "https://i.ibb.co/qFr7drRL/Startup-Designers-Meetup.jpg",
+    "category": "Meetup",
+    "date": "2025-06-05",
+    "location": "Dhaka, Bangladesh",
+    "entry_fee": "$100",
+    "description": "Local meetup for startup founders and designers to collaborate, pitch ideas, and network."
+  },
+  {
+    "id": "even007",
+    "name": "Global Web Dev Conference",
+     "trinner_name": "Chloe Kim",
+    "thumbnail": "https://i.ibb.co/xtp9h03j/Global-Web-Dev-Conference.jpg",
+    "category": "Conference",
+    "date": "2025-10-12",
+    "location": "Tokyo, Japan",
+    "entry_fee": "$600",
+    "description": "A global conference focusing on the latest trends and technologies in web development."
+  },
+  {
+    "id": "even008",
+    "name": "AI & Design Hackathon",
+     "trinner_name": "Arjun Mehta",
+    "thumbnail": "https://i.ibb.co/MDCp8BLv/AI-Design-Hackathon.jpg",
+    "category": "Hackathon",
+    "date": "2025-11-05",
+    "location": "Singapore",
+    "entry_fee": "$150",
+    "description": "A 48-hour hackathon bringing together designers and developers to build AI-driven design solutions."
+  },
+  {
+    "id": "even009",
+    "name": "Virtual Reality Expo",
+     "trinner_name": "Sophia Martinez",
+    "thumbnail": "https://i.ibb.co/DfF89kM7/Virtual-Reality-Expo.jpg",
+    "category": "Exhibition",
+    "date": "2025-12-01",
+    "location": "Dubai, UAE",
+    "entry_fee": "$300",
+    "description": "Experience the latest VR technologies and innovations from industry leaders and startups."
+  },
+  {
+    "id": "even010",
+    "name": "Design Leaders Summit",
+     "trinner_name": " Jacob Nguyen",
+    "thumbnail": "https://i.ibb.co/NgtM02dc/Design-Leaders-Summit.jpg",
+    "category": "Summit",
+    "date": "2025-12-20",
+    "location": "Paris, France",
+    "entry_fee": "$550",
+    "description": "A summit for design leaders to share insights, network, and explore the future of design leadership."
+  },
+  {
+    "id": "even011",
+    "name": "Front-End Masters Workshop",
+     "trinner_name": "Mia Robinson",
+    "thumbnail": "https://i.ibb.co/pvY6HV8X/Front-End-Masters-Workshop.webp",
+    "category": "Workshop",
+    "date": "2025-10-25",
+    "location": "Amsterdam, Netherlands",
+    "entry_fee": "$400",
+    "description": "An advanced workshop for front-end developers to master modern JavaScript frameworks and responsive design."
+  },
+  {
+    "id": "even012",
+    "name": "Digital Marketing Expo",
+     "trinner_name": "Olivia Brooks",
+    "thumbnail": "https://i.ibb.co/Ld6nwRXj/Digital-Marketing-Expo.webp",
+    "category": "Exhibition",
+    "date": "2025-11-15",
+    "location": "Sydney, Australia",
+    "entry_fee": "$350",
+    "description": "Explore cutting-edge marketing strategies and network with top digital marketers from around the globe."
+  }
+]
